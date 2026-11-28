@@ -83,6 +83,18 @@
     "release_date": "2026-11-24",
     "title": "Way of the Warrior Kid"
   },
+  "svod:8:1480665": {
+    "arrived": "2026-11-28T21:00:42.388710+00:00",
+    "movie_id": 1480665,
+    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+    "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-04",
+    "reason": "reviews",
+    "release_date": "2026-11-27",
+    "title": "The Hunchback, Soul of Paris"
+  },
   "svod:8:1599329": {
     "arrived": "2026-11-25T22:36:46.296493+00:00",
     "movie_id": 1599329,
