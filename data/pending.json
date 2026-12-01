@@ -11,30 +11,6 @@
     "release_date": "2026-06-26",
     "title": "De Gaulle: Libert\u00e9"
   },
-  "rentals:10:1219507": {
-    "arrived": "2026-11-02T22:21:23.934460+00:00",
-    "movie_id": 1219507,
-    "overview": "When a complacent young bartender living in small-town Maine agrees to model for a existentially floundering painter on an artist's retreat, both women must confront their preconceptions of what makes a good life.",
-    "poster_path": "/pwLQA4dir1QY3RzPOWb89yXsWNv.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-01",
-    "reason": "digital",
-    "release_date": "2026-11-01",
-    "title": "In Transit"
-  },
-  "rentals:10:1573791": {
-    "arrived": "2026-11-29T21:20:46.512789+00:00",
-    "movie_id": 1573791,
-    "overview": "A writer finds six bone-chilling tapes in an abandoned mansion that unleash horror, pushing the boundaries of suspense, mystery and fear to the extreme.",
-    "poster_path": "/wjahP6JHZWnhkkagO74s99Ue2MR.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "Echoes from the Midnight Mansion"
-  },
   "rentals:10:1626719": {
     "arrived": "2026-11-27T22:04:45.364645+00:00",
     "movie_id": 1626719,
@@ -46,6 +22,30 @@
     "reason": "reviews",
     "release_date": "2026-11-27",
     "title": "The Wicked Hour"
+  },
+  "rentals:10:1741641": {
+    "arrived": "2026-12-01T03:56:11.251451+00:00",
+    "movie_id": 1741641,
+    "overview": "Ambitious writer Claire visits a new Christmas retreat for a career-making article, but falling for owner Julian forces her to choose between chasing headlines and embracing the season's true magic and her heart.",
+    "poster_path": "/yFs2APIpZovnXFmkX13QewkBLXS.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-05",
+    "reason": "reviews",
+    "release_date": "2026-11-28",
+    "title": "Checking Inn for Christmas"
+  },
+  "rentals:10:1799512": {
+    "arrived": "2026-12-01T03:56:11.251451+00:00",
+    "movie_id": 1799512,
+    "overview": "Fancy prepares for the biggest season of her life and to secure the future of her boutique while planning her dream Christmas wedding to fiance Jaylen, with the help of her mother Evelyn and sister Belle.",
+    "poster_path": "/gnJSy1aIionrDRFvsLc5YGj7o5J.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-05",
+    "reason": "reviews",
+    "release_date": "2026-11-28",
+    "title": "Christmas Everyday: Married and Bright"
   },
   "rentals:10:1801857": {
     "arrived": "2026-11-26T22:24:53.647223+00:00",
@@ -59,42 +59,6 @@
     "release_date": "2026-11-26",
     "title": "A Memorable Christmas"
   },
-  "rentals:10:1843337": {
-    "arrived": "2026-11-27T22:04:45.364645+00:00",
-    "movie_id": 1843337,
-    "overview": "",
-    "poster_path": null,
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "Viljen til sejr"
-  },
-  "svod:1899:1764131": {
-    "arrived": "2026-11-26T22:24:53.647223+00:00",
-    "movie_id": 1764131,
-    "overview": "Follow the unfolding of a catastrophic blizzard that swiftly buried the city of Buffalo in snow and darkness, cutting power, heat, and visibility to residents trapped at home and on roads. A McDonald\u2019s manager breaks protocol to create an impromptu refuge, people instantly mobilize to rescue their neighbors, and a community comes together in the most unexpected Christmas Eve celebration.",
-    "poster_path": "/iF63sGX6KilPI84Ly3GNVKYOdwZ.jpg",
-    "provider_id": 1899,
-    "provider_name": "Max",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "The Buffalo Miracle"
-  },
-  "svod:350:1280115": {
-    "arrived": "2026-11-25T22:36:46.296493+00:00",
-    "movie_id": 1280115,
-    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-    "poster_path": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-    "provider_id": 350,
-    "provider_name": "Apple TV+",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "Way of the Warrior Kid"
-  },
   "svod:8:1480665": {
     "arrived": "2026-11-28T21:00:42.388710+00:00",
     "movie_id": 1480665,
@@ -106,66 +70,6 @@
     "reason": "reviews",
     "release_date": "2026-11-27",
     "title": "The Hunchback, Soul of Paris"
-  },
-  "svod:8:1599329": {
-    "arrived": "2026-11-25T22:36:46.296493+00:00",
-    "movie_id": 1599329,
-    "overview": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she\u2019s been missing. What she doesn\u2019t know is that he\u2019s Luke, the rugged renovator transforming her grandmother\u2019s Christmas Eve venue \u2014 and the last guy she\u2019d ever expect to fall for in real life.",
-    "poster_path": "/oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "All for Christmas"
-  },
-  "svod:8:1802703": {
-    "arrived": "2026-11-25T22:36:46.296493+00:00",
-    "movie_id": 1802703,
-    "overview": "Traces Lowe's career from his breakout roles in \u201cThe Outsiders\u201d and \u201cSt. Elmo\u2019s Fire\u201d to his Emmy-nominated performance on \u201cThe West Wing\u201d and how he maintained his Hollywood career.",
-    "poster_path": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "Rob Lowe: The Outsider"
-  },
-  "svod:8:1824177": {
-    "arrived": "2026-11-25T22:36:46.296493+00:00",
-    "movie_id": 1824177,
-    "overview": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
-    "poster_path": "/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-01",
-    "reason": "reviews",
-    "release_date": "2026-11-24",
-    "title": "Nate Bargatze: Good for Nathan"
-  },
-  "svod:8:1829270": {
-    "arrived": "2026-11-25T22:36:46.296493+00:00",
-    "movie_id": 1829270,
-    "overview": "Influencer Chiara Ferragni opens up for the first time on the charity scandal that rocked her career and sparked the end of her high-profile marriage.",
-    "poster_path": "/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-11-30",
-    "reason": "reviews",
-    "release_date": "2026-11-23",
-    "title": "Chiara Ferragni: Front Facing"
-  },
-  "svod:9:1611767": {
-    "arrived": "2026-11-24T23:04:09.272056+00:00",
-    "movie_id": 1611767,
-    "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-    "poster_path": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-11-30",
-    "reason": "reviews",
-    "release_date": "2026-11-23",
-    "title": "Clashing Through the Snow"
   },
   "svod:9:1801857": {
     "arrived": "2026-11-26T22:24:53.647223+00:00",
