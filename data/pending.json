@@ -35,6 +35,18 @@
     "release_date": "2026-11-28",
     "title": "Checking Inn for Christmas"
   },
+  "rentals:10:1771850": {
+    "arrived": "2026-12-02T11:51:17.049432+00:00",
+    "movie_id": 1771850,
+    "overview": "Two witless fish delivery guys are forced to dispose of a body by local gangsters, but soon discover the old lady in the bodybag is very much alive.",
+    "poster_path": "/3nx8JV4jITiBirlwVAPa3P42f4D.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-08",
+    "reason": "reviews",
+    "release_date": "2026-12-01",
+    "title": "Ice Bros"
+  },
   "rentals:10:1799512": {
     "arrived": "2026-12-01T03:56:11.251451+00:00",
     "movie_id": 1799512,
@@ -58,6 +70,42 @@
     "reason": "reviews",
     "release_date": "2026-11-26",
     "title": "A Memorable Christmas"
+  },
+  "svod:15:1594516": {
+    "arrived": "2026-12-02T11:51:17.049432+00:00",
+    "movie_id": 1594516,
+    "overview": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
+    "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+    "provider_id": 15,
+    "provider_name": "Hulu",
+    "publish_after": "2026-12-05",
+    "reason": "reviews",
+    "release_date": "2026-11-28",
+    "title": "Holiday Ever After: A Disney World Wish Come True"
+  },
+  "svod:15:1810889": {
+    "arrived": "2026-12-02T11:51:17.049432+00:00",
+    "movie_id": 1810889,
+    "overview": "Go behind the scenes with National Geographic to explore the massive engineering and creative journey of building Disney Cruise Line's largest ship to date, the Disney Adventure. From its initial rescue as a partially constructed vessel to its transformation into a floating Disney wonderland, this special documents the innovative design, construction challenges, and unparalleled scale required to bring this new class of ship to life.",
+    "poster_path": "/iVZrSAPYzIzv25f3oKarOsCaG4V.jpg",
+    "provider_id": 15,
+    "provider_name": "Hulu",
+    "publish_after": "2026-12-05",
+    "reason": "reviews",
+    "release_date": "2026-11-28",
+    "title": "Disney Adventure: Charting a New Course"
+  },
+  "svod:15:1824693": {
+    "arrived": "2026-12-02T11:51:17.049432+00:00",
+    "movie_id": 1824693,
+    "overview": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
+    "poster_path": "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+    "provider_id": 15,
+    "provider_name": "Hulu",
+    "publish_after": "2026-12-04",
+    "reason": "reviews",
+    "release_date": "2026-11-27",
+    "title": "Bobby Lee: Finally"
   },
   "svod:8:1480665": {
     "arrived": "2026-11-28T21:00:42.388710+00:00",
