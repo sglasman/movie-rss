@@ -59,18 +59,6 @@
     "release_date": "2026-11-28",
     "title": "Christmas Everyday: Married and Bright"
   },
-  "rentals:10:1801857": {
-    "arrived": "2026-11-26T22:24:53.647223+00:00",
-    "movie_id": 1801857,
-    "overview": "Harper is on the verge of becoming partner at her prestigious law firm when she's sent home for the holidays to finalize a major real estate deal before Christmas Eve. But her career ambitions are shaken when she discovers the property in question is her hometown's beloved community center \u2014 a place filled with cherished memories and the heart of the town's holiday traditions. As Harper reconnects with old friends, family, and the spirit of Christmas, she finds herself torn between professional success and doing what she knows is right. With romance, small-town charm, and heartfelt holiday magic, A Memorable Christmas is a warm and uplifting story about love, second chances, and discovering what truly matters.",
-    "poster_path": "/ApU5R6CbVpM8ZALGkGf15GbkQ7H.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-03",
-    "reason": "reviews",
-    "release_date": "2026-11-26",
-    "title": "A Memorable Christmas"
-  },
   "svod:15:1594516": {
     "arrived": "2026-12-02T11:51:17.049432+00:00",
     "movie_id": 1594516,
@@ -119,16 +107,28 @@
     "release_date": "2026-11-27",
     "title": "The Hunchback, Soul of Paris"
   },
-  "svod:9:1801857": {
-    "arrived": "2026-11-26T22:24:53.647223+00:00",
-    "movie_id": 1801857,
-    "overview": "Harper is on the verge of becoming partner at her prestigious law firm when she's sent home for the holidays to finalize a major real estate deal before Christmas Eve. But her career ambitions are shaken when she discovers the property in question is her hometown's beloved community center \u2014 a place filled with cherished memories and the heart of the town's holiday traditions. As Harper reconnects with old friends, family, and the spirit of Christmas, she finds herself torn between professional success and doing what she knows is right. With romance, small-town charm, and heartfelt holiday magic, A Memorable Christmas is a warm and uplifting story about love, second chances, and discovering what truly matters.",
-    "poster_path": "/ApU5R6CbVpM8ZALGkGf15GbkQ7H.jpg",
+  "svod:8:1588626": {
+    "arrived": "2026-12-03T15:55:11.823122+00:00",
+    "movie_id": 1588626,
+    "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
+    "poster_path": "/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-09",
+    "reason": "reviews",
+    "release_date": "2026-12-02",
+    "title": "In a Holidaze"
+  },
+  "svod:9:1137888": {
+    "arrived": "2026-12-03T15:55:11.823122+00:00",
+    "movie_id": 1137888,
+    "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
     "provider_id": 9,
     "provider_name": "Prime Video",
-    "publish_after": "2026-12-03",
+    "publish_after": "2026-12-09",
     "reason": "reviews",
-    "release_date": "2026-11-26",
-    "title": "A Memorable Christmas"
+    "release_date": "2026-12-02",
+    "title": "The Man with the Bag"
   }
 }
