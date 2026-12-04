@@ -1,27 +1,15 @@
 {
-  "rentals:10:1165369": {
-    "arrived": "2026-11-27T22:04:45.364645+00:00",
-    "movie_id": 1165369,
-    "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-    "poster_path": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+  "rentals:10:1337187": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1337187,
+    "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
+    "poster_path": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-04",
-    "reason": "digital",
-    "release_date": "2026-06-26",
-    "title": "De Gaulle: Libert\u00e9"
-  },
-  "rentals:10:1626719": {
-    "arrived": "2026-11-27T22:04:45.364645+00:00",
-    "movie_id": 1626719,
-    "overview": "A documentary director gathers her friends to document a haunted house, only to witness horrific paranormal activity.",
-    "poster_path": "/hR54vD8ZupTVF4rCtjFtMUWX2q7.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-04",
+    "publish_after": "2026-12-11",
     "reason": "reviews",
-    "release_date": "2026-11-27",
-    "title": "The Wicked Hour"
+    "release_date": "2026-12-04",
+    "title": "The Designer"
   },
   "rentals:10:1741641": {
     "arrived": "2026-12-01T03:56:11.251451+00:00",
@@ -83,29 +71,17 @@
     "release_date": "2026-11-28",
     "title": "Disney Adventure: Charting a New Course"
   },
-  "svod:15:1824693": {
-    "arrived": "2026-12-02T11:51:17.049432+00:00",
-    "movie_id": 1824693,
-    "overview": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
-    "poster_path": "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
-    "provider_id": 15,
-    "provider_name": "Hulu",
-    "publish_after": "2026-12-04",
+  "svod:350:1801852": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1801852,
+    "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+    "poster_path": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+    "provider_id": 350,
+    "provider_name": "Apple TV+",
+    "publish_after": "2026-12-10",
     "reason": "reviews",
-    "release_date": "2026-11-27",
-    "title": "Bobby Lee: Finally"
-  },
-  "svod:8:1480665": {
-    "arrived": "2026-11-28T21:00:42.388710+00:00",
-    "movie_id": 1480665,
-    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-    "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-04",
-    "reason": "reviews",
-    "release_date": "2026-11-27",
-    "title": "The Hunchback, Soul of Paris"
+    "release_date": "2026-12-03",
+    "title": "Fraggle Rock: A Holiday Gift"
   },
   "svod:8:1588626": {
     "arrived": "2026-12-03T15:55:11.823122+00:00",
@@ -119,6 +95,42 @@
     "release_date": "2026-12-02",
     "title": "In a Holidaze"
   },
+  "svod:8:1591961": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1591961,
+    "overview": "A first love comes back into your life after seven years, but this time, she\u2019s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+    "poster_path": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-10",
+    "reason": "reviews",
+    "release_date": "2026-12-03",
+    "title": "My Crazy Feminist Girlfriend"
+  },
+  "svod:8:1780359": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1780359,
+    "overview": "Surrounded by his closest friends, family and pets, J\u00e3o prepares for his return to the stage after a long break and the loss of his father.",
+    "poster_path": "/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-10",
+    "reason": "reviews",
+    "release_date": "2026-12-03",
+    "title": "J\u00e3o: Tales from the Void"
+  },
+  "svod:8:1818957": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1818957,
+    "overview": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+    "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-10",
+    "reason": "reviews",
+    "release_date": "2026-12-03",
+    "title": "Gianmarco Soresi: God Forbid"
+  },
   "svod:9:1137888": {
     "arrived": "2026-12-03T15:55:11.823122+00:00",
     "movie_id": 1137888,
@@ -130,5 +142,17 @@
     "reason": "reviews",
     "release_date": "2026-12-02",
     "title": "The Man with the Bag"
+  },
+  "svod:9:1771940": {
+    "arrived": "2026-12-04T21:30:34.373033+00:00",
+    "movie_id": 1771940,
+    "overview": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
+    "poster_path": "/dkx6eYkKxkElG9lem9CWr0uogtQ.jpg",
+    "provider_id": 9,
+    "provider_name": "Prime Video",
+    "publish_after": "2026-12-09",
+    "reason": "reviews",
+    "release_date": "2026-12-02",
+    "title": "Yes, Christmas"
   }
 }
