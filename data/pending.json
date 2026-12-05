@@ -11,17 +11,17 @@
     "release_date": "2026-12-04",
     "title": "The Designer"
   },
-  "rentals:10:1741641": {
-    "arrived": "2026-12-01T03:56:11.251451+00:00",
-    "movie_id": 1741641,
-    "overview": "Ambitious writer Claire visits a new Christmas retreat for a career-making article, but falling for owner Julian forces her to choose between chasing headlines and embracing the season's true magic and her heart.",
-    "poster_path": "/yFs2APIpZovnXFmkX13QewkBLXS.jpg",
+  "rentals:10:1689948": {
+    "arrived": "2026-12-05T21:19:53.249544+00:00",
+    "movie_id": 1689948,
+    "overview": "A white-trash woman, married to a very wealthy, very posh British man, and her very serious and very classy sister absolutely loathe each other, but while the husband is out of town on Christmas Eve, there\u2019s a break-in, and the sisters must combine forces and figure out nifty ways to defend their beautiful, luxurious estate.",
+    "poster_path": "/lsI8MAciXZXICvWlnHyZwFggOIX.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-05",
+    "publish_after": "2026-12-07",
     "reason": "reviews",
-    "release_date": "2026-11-28",
-    "title": "Checking Inn for Christmas"
+    "release_date": "2026-11-30",
+    "title": "The Fight Before Christmas"
   },
   "rentals:10:1771850": {
     "arrived": "2026-12-02T11:51:17.049432+00:00",
@@ -35,41 +35,29 @@
     "release_date": "2026-12-01",
     "title": "Ice Bros"
   },
-  "rentals:10:1799512": {
-    "arrived": "2026-12-01T03:56:11.251451+00:00",
-    "movie_id": 1799512,
-    "overview": "Fancy prepares for the biggest season of her life and to secure the future of her boutique while planning her dream Christmas wedding to fiance Jaylen, with the help of her mother Evelyn and sister Belle.",
-    "poster_path": "/gnJSy1aIionrDRFvsLc5YGj7o5J.jpg",
+  "rentals:10:1857666": {
+    "arrived": "2026-12-05T21:19:53.249544+00:00",
+    "movie_id": 1857666,
+    "overview": "Ron Funches is in top form with his latest special. Laying bare the trials of trying to be a better dad, staying in shape, divorce, and love, it's a hilarious and poignant hour of comedy as only Ron can deliver.",
+    "poster_path": "/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-05",
+    "publish_after": "2026-12-09",
     "reason": "reviews",
-    "release_date": "2026-11-28",
-    "title": "Christmas Everyday: Married and Bright"
+    "release_date": "2026-12-02",
+    "title": "Ron Funches: Eat Cookies & Die"
   },
-  "svod:15:1594516": {
-    "arrived": "2026-12-02T11:51:17.049432+00:00",
-    "movie_id": 1594516,
-    "overview": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
-    "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+  "svod:15:1847797": {
+    "arrived": "2026-12-05T21:19:53.249544+00:00",
+    "movie_id": 1847797,
+    "overview": "Spencer takes on the ultimate endurance challenge: seven Ironman-distance triathlons across all seven continents in 21 days. But this isn\u2019t just a test of physical endurance. As his body breaks down, Spencer confronts his past, the loss of his brother, his relationship with alcohol and the persona he has spent years hiding behind. How far will he push himself?",
+    "poster_path": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
     "provider_id": 15,
     "provider_name": "Hulu",
-    "publish_after": "2026-12-05",
+    "publish_after": "2026-12-11",
     "reason": "reviews",
-    "release_date": "2026-11-28",
-    "title": "Holiday Ever After: A Disney World Wish Come True"
-  },
-  "svod:15:1810889": {
-    "arrived": "2026-12-02T11:51:17.049432+00:00",
-    "movie_id": 1810889,
-    "overview": "Go behind the scenes with National Geographic to explore the massive engineering and creative journey of building Disney Cruise Line's largest ship to date, the Disney Adventure. From its initial rescue as a partially constructed vessel to its transformation into a floating Disney wonderland, this special documents the innovative design, construction challenges, and unparalleled scale required to bring this new class of ship to life.",
-    "poster_path": "/iVZrSAPYzIzv25f3oKarOsCaG4V.jpg",
-    "provider_id": 15,
-    "provider_name": "Hulu",
-    "publish_after": "2026-12-05",
-    "reason": "reviews",
-    "release_date": "2026-11-28",
-    "title": "Disney Adventure: Charting a New Course"
+    "release_date": "2026-12-04",
+    "title": "Breaking Spencer Matthews"
   },
   "svod:350:1801852": {
     "arrived": "2026-12-04T21:30:34.373033+00:00",
@@ -130,6 +118,30 @@
     "reason": "reviews",
     "release_date": "2026-12-03",
     "title": "Gianmarco Soresi: God Forbid"
+  },
+  "svod:8:1824685": {
+    "arrived": "2026-12-05T21:19:53.249544+00:00",
+    "movie_id": 1824685,
+    "overview": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company\u2019s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker\u2019s wife?",
+    "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-11",
+    "reason": "reviews",
+    "release_date": "2026-12-04",
+    "title": "Who Killed the Banker's Widow?"
+  },
+  "svod:8:1858155": {
+    "arrived": "2026-12-05T21:19:53.249544+00:00",
+    "movie_id": 1858155,
+    "overview": "Filmmakers Javier Calvo and Javier Ambrossi reveal the artistry, passion and extraordinary collaboration behind their epic, award-winning romance.",
+    "poster_path": "/sUwMy8EsWOvHYGzfLuG1akG58pd.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-09",
+    "reason": "reviews",
+    "release_date": "2026-12-02",
+    "title": "Making La bola negra"
   },
   "svod:9:1137888": {
     "arrived": "2026-12-03T15:55:11.823122+00:00",
