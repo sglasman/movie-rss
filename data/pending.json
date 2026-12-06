@@ -35,6 +35,18 @@
     "release_date": "2026-12-01",
     "title": "Ice Bros"
   },
+  "rentals:10:1837328": {
+    "arrived": "2026-12-06T21:20:50.782599+00:00",
+    "movie_id": 1837328,
+    "overview": "When fading Broadway star Ava takes on a comeback role in a high-profile Christmas musical, she welcomes a devoted young fan into her orbit\u2014only to discover too late that the aspiring understudy has orchestrated a terrifying plan to replace her. As Ava is held captive beneath the theater while her rival steals her role, her voice, and her life, she must fight to reclaim her identity before the world forgets she ever existed.",
+    "poster_path": "/4kHXEjJBjgHWC17BKOeCwn8pkc4.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-11",
+    "reason": "reviews",
+    "release_date": "2026-12-04",
+    "title": "'Twas the Night Before Murder"
+  },
   "rentals:10:1857666": {
     "arrived": "2026-12-05T21:19:53.249544+00:00",
     "movie_id": 1857666,
@@ -142,6 +154,18 @@
     "reason": "reviews",
     "release_date": "2026-12-02",
     "title": "Making La bola negra"
+  },
+  "svod:8:1860352": {
+    "arrived": "2026-12-06T21:20:50.782599+00:00",
+    "movie_id": 1860352,
+    "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+    "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-11",
+    "reason": "reviews",
+    "release_date": "2026-12-04",
+    "title": "Jagun Jagun 2 (War of Warriors)"
   },
   "svod:9:1137888": {
     "arrived": "2026-12-03T15:55:11.823122+00:00",
