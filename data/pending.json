@@ -11,29 +11,17 @@
     "release_date": "2026-12-04",
     "title": "The Designer"
   },
-  "rentals:10:1689948": {
-    "arrived": "2026-12-05T21:19:53.249544+00:00",
-    "movie_id": 1689948,
-    "overview": "A white-trash woman, married to a very wealthy, very posh British man, and her very serious and very classy sister absolutely loathe each other, but while the husband is out of town on Christmas Eve, there\u2019s a break-in, and the sisters must combine forces and figure out nifty ways to defend their beautiful, luxurious estate.",
-    "poster_path": "/lsI8MAciXZXICvWlnHyZwFggOIX.jpg",
+  "rentals:10:1799520": {
+    "arrived": "2026-12-08T03:01:17.589754+00:00",
+    "movie_id": 1799520,
+    "overview": "A grieving widow travels to Lisbon to meet the recipient of her late husband's heart, only to fall for the woman's brother.",
+    "poster_path": null,
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-07",
+    "publish_after": "2026-12-12",
     "reason": "reviews",
-    "release_date": "2026-11-30",
-    "title": "The Fight Before Christmas"
-  },
-  "rentals:10:1771850": {
-    "arrived": "2026-12-02T11:51:17.049432+00:00",
-    "movie_id": 1771850,
-    "overview": "Two witless fish delivery guys are forced to dispose of a body by local gangsters, but soon discover the old lady in the bodybag is very much alive.",
-    "poster_path": "/3nx8JV4jITiBirlwVAPa3P42f4D.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-08",
-    "reason": "reviews",
-    "release_date": "2026-12-01",
-    "title": "Ice Bros"
+    "release_date": "2026-12-05",
+    "title": "Christmas from the Heart"
   },
   "rentals:10:1837328": {
     "arrived": "2026-12-06T21:20:50.782599+00:00",
