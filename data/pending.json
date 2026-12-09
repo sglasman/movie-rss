@@ -23,6 +23,18 @@
     "release_date": "2026-12-05",
     "title": "Christmas from the Heart"
   },
+  "rentals:10:1799521": {
+    "arrived": "2026-12-09T00:09:27.378646+00:00",
+    "movie_id": 1799521,
+    "overview": "An events coordinator reunites a veteran with his estranged son, who unexpectedly falls for the woman responsible for bringing them back together.",
+    "poster_path": "/xo1v8JvHyhFUSVY45Q1yMWEWj3e.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-13",
+    "reason": "reviews",
+    "release_date": "2026-12-06",
+    "title": "Mending Hearts for Christmas"
+  },
   "rentals:10:1837328": {
     "arrived": "2026-12-06T21:20:50.782599+00:00",
     "movie_id": 1837328,
@@ -35,17 +47,17 @@
     "release_date": "2026-12-04",
     "title": "'Twas the Night Before Murder"
   },
-  "rentals:10:1857666": {
-    "arrived": "2026-12-05T21:19:53.249544+00:00",
-    "movie_id": 1857666,
-    "overview": "Ron Funches is in top form with his latest special. Laying bare the trials of trying to be a better dad, staying in shape, divorce, and love, it's a hilarious and poignant hour of comedy as only Ron can deliver.",
-    "poster_path": "/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-09",
+  "svod:15:1794619": {
+    "arrived": "2026-12-09T00:09:27.378646+00:00",
+    "movie_id": 1794619,
+    "overview": "A record-breaking Christmas snowstorm means one thing to the Belcher kids \u2014 a record-breaking Christmas snow fort.",
+    "poster_path": "/6BAqdf1uruwlLPm1uu2xkR608V4.jpg",
+    "provider_id": 15,
+    "provider_name": "Hulu",
+    "publish_after": "2026-12-14",
     "reason": "reviews",
-    "release_date": "2026-12-02",
-    "title": "Ron Funches: Eat Cookies & Die"
+    "release_date": "2026-12-07",
+    "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short"
   },
   "svod:15:1847797": {
     "arrived": "2026-12-05T21:19:53.249544+00:00",
@@ -70,18 +82,6 @@
     "reason": "reviews",
     "release_date": "2026-12-03",
     "title": "Fraggle Rock: A Holiday Gift"
-  },
-  "svod:8:1588626": {
-    "arrived": "2026-12-03T15:55:11.823122+00:00",
-    "movie_id": 1588626,
-    "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
-    "poster_path": "/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-09",
-    "reason": "reviews",
-    "release_date": "2026-12-02",
-    "title": "In a Holidaze"
   },
   "svod:8:1591961": {
     "arrived": "2026-12-04T21:30:34.373033+00:00",
@@ -131,18 +131,6 @@
     "release_date": "2026-12-04",
     "title": "Who Killed the Banker's Widow?"
   },
-  "svod:8:1858155": {
-    "arrived": "2026-12-05T21:19:53.249544+00:00",
-    "movie_id": 1858155,
-    "overview": "Filmmakers Javier Calvo and Javier Ambrossi reveal the artistry, passion and extraordinary collaboration behind their epic, award-winning romance.",
-    "poster_path": "/sUwMy8EsWOvHYGzfLuG1akG58pd.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-09",
-    "reason": "reviews",
-    "release_date": "2026-12-02",
-    "title": "Making La bola negra"
-  },
   "svod:8:1860352": {
     "arrived": "2026-12-06T21:20:50.782599+00:00",
     "movie_id": 1860352,
@@ -154,29 +142,5 @@
     "reason": "reviews",
     "release_date": "2026-12-04",
     "title": "Jagun Jagun 2 (War of Warriors)"
-  },
-  "svod:9:1137888": {
-    "arrived": "2026-12-03T15:55:11.823122+00:00",
-    "movie_id": 1137888,
-    "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
-    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-12-09",
-    "reason": "reviews",
-    "release_date": "2026-12-02",
-    "title": "The Man with the Bag"
-  },
-  "svod:9:1771940": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1771940,
-    "overview": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
-    "poster_path": "/dkx6eYkKxkElG9lem9CWr0uogtQ.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-12-09",
-    "reason": "reviews",
-    "release_date": "2026-12-02",
-    "title": "Yes, Christmas"
   }
 }
