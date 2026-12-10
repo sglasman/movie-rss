@@ -35,6 +35,18 @@
     "release_date": "2026-12-06",
     "title": "Mending Hearts for Christmas"
   },
+  "rentals:10:1810582": {
+    "arrived": "2026-12-10T04:16:17.701499+00:00",
+    "movie_id": 1810582,
+    "overview": "Recalling a seven-decade career as a prolific TV producer and director, George Schlatter created Rowan & Martin\u2019s Laugh-In, the groundbreaking comedy variety hour that launched on NBC in 1968.",
+    "poster_path": "/2E8MAcwjM9rRdIYyu0obupGnahV.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-15",
+    "reason": "reviews",
+    "release_date": "2026-12-08",
+    "title": "Sock It to Me: The Legend of George Schlatter"
+  },
   "rentals:10:1837328": {
     "arrived": "2026-12-06T21:20:50.782599+00:00",
     "movie_id": 1837328,
@@ -71,53 +83,17 @@
     "release_date": "2026-12-04",
     "title": "Breaking Spencer Matthews"
   },
-  "svod:350:1801852": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1801852,
-    "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
-    "poster_path": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-    "provider_id": 350,
-    "provider_name": "Apple TV+",
-    "publish_after": "2026-12-10",
+  "svod:1899:1864114": {
+    "arrived": "2026-12-10T04:16:17.701499+00:00",
+    "movie_id": 1864114,
+    "overview": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House\u2014the beloved community theater where she grew up dancing\u2014is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
+    "poster_path": "/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg",
+    "provider_id": 1899,
+    "provider_name": "Max",
+    "publish_after": "2026-12-12",
     "reason": "reviews",
-    "release_date": "2026-12-03",
-    "title": "Fraggle Rock: A Holiday Gift"
-  },
-  "svod:8:1591961": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1591961,
-    "overview": "A first love comes back into your life after seven years, but this time, she\u2019s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
-    "poster_path": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-10",
-    "reason": "reviews",
-    "release_date": "2026-12-03",
-    "title": "My Crazy Feminist Girlfriend"
-  },
-  "svod:8:1780359": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1780359,
-    "overview": "Surrounded by his closest friends, family and pets, J\u00e3o prepares for his return to the stage after a long break and the loss of his father.",
-    "poster_path": "/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-10",
-    "reason": "reviews",
-    "release_date": "2026-12-03",
-    "title": "J\u00e3o: Tales from the Void"
-  },
-  "svod:8:1818957": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1818957,
-    "overview": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
-    "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-10",
-    "reason": "reviews",
-    "release_date": "2026-12-03",
-    "title": "Gianmarco Soresi: God Forbid"
+    "release_date": "2026-12-05",
+    "title": "Tapping into Christmas"
   },
   "svod:8:1824685": {
     "arrived": "2026-12-05T21:19:53.249544+00:00",
