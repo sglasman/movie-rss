@@ -1,16 +1,4 @@
 {
-  "rentals:10:1337187": {
-    "arrived": "2026-12-04T21:30:34.373033+00:00",
-    "movie_id": 1337187,
-    "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
-    "poster_path": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-11",
-    "reason": "reviews",
-    "release_date": "2026-12-04",
-    "title": "The Designer"
-  },
   "rentals:10:1799520": {
     "arrived": "2026-12-08T03:01:17.589754+00:00",
     "movie_id": 1799520,
@@ -47,17 +35,17 @@
     "release_date": "2026-12-08",
     "title": "Sock It to Me: The Legend of George Schlatter"
   },
-  "rentals:10:1837328": {
-    "arrived": "2026-12-06T21:20:50.782599+00:00",
-    "movie_id": 1837328,
-    "overview": "When fading Broadway star Ava takes on a comeback role in a high-profile Christmas musical, she welcomes a devoted young fan into her orbit\u2014only to discover too late that the aspiring understudy has orchestrated a terrifying plan to replace her. As Ava is held captive beneath the theater while her rival steals her role, her voice, and her life, she must fight to reclaim her identity before the world forgets she ever existed.",
-    "poster_path": "/4kHXEjJBjgHWC17BKOeCwn8pkc4.jpg",
+  "rentals:10:1837227": {
+    "arrived": "2026-12-11T06:39:14.330516+00:00",
+    "movie_id": 1837227,
+    "overview": "The sequel to Hernan Zin\u2019s Oscar-shortlisted documentary Born in Gaza.  In 2014, Born in Gaza documented the lives of ten Palestinian children growing up under siege. The documentary offered an intimate portrait of childhood in Gaza during the 2014 war.  Ten years later, Born in Gaza II returns to some of the children we first met, revisiting their stories and exploring how their lives have unfolded as Gaza faces another devastating war.",
+    "poster_path": null,
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-11",
+    "publish_after": "2026-12-18",
     "reason": "reviews",
-    "release_date": "2026-12-04",
-    "title": "'Twas the Night Before Murder"
+    "release_date": "2026-12-11",
+    "title": "Born in Gaza II"
   },
   "svod:15:1794619": {
     "arrived": "2026-12-09T00:09:27.378646+00:00",
@@ -71,18 +59,6 @@
     "release_date": "2026-12-07",
     "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short"
   },
-  "svod:15:1847797": {
-    "arrived": "2026-12-05T21:19:53.249544+00:00",
-    "movie_id": 1847797,
-    "overview": "Spencer takes on the ultimate endurance challenge: seven Ironman-distance triathlons across all seven continents in 21 days. But this isn\u2019t just a test of physical endurance. As his body breaks down, Spencer confronts his past, the loss of his brother, his relationship with alcohol and the persona he has spent years hiding behind. How far will he push himself?",
-    "poster_path": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
-    "provider_id": 15,
-    "provider_name": "Hulu",
-    "publish_after": "2026-12-11",
-    "reason": "reviews",
-    "release_date": "2026-12-04",
-    "title": "Breaking Spencer Matthews"
-  },
   "svod:1899:1864114": {
     "arrived": "2026-12-10T04:16:17.701499+00:00",
     "movie_id": 1864114,
@@ -95,28 +71,16 @@
     "release_date": "2026-12-05",
     "title": "Tapping into Christmas"
   },
-  "svod:8:1824685": {
-    "arrived": "2026-12-05T21:19:53.249544+00:00",
-    "movie_id": 1824685,
-    "overview": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company\u2019s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker\u2019s wife?",
-    "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+  "svod:8:1866031": {
+    "arrived": "2026-12-11T06:39:14.330516+00:00",
+    "movie_id": 1866031,
+    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+    "poster_path": "/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
     "provider_id": 8,
     "provider_name": "Netflix",
-    "publish_after": "2026-12-11",
+    "publish_after": "2026-12-16",
     "reason": "reviews",
-    "release_date": "2026-12-04",
-    "title": "Who Killed the Banker's Widow?"
-  },
-  "svod:8:1860352": {
-    "arrived": "2026-12-06T21:20:50.782599+00:00",
-    "movie_id": 1860352,
-    "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-    "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-11",
-    "reason": "reviews",
-    "release_date": "2026-12-04",
-    "title": "Jagun Jagun 2 (War of Warriors)"
+    "release_date": "2026-12-09",
+    "title": "Sing: Holiday Dance-Off"
   }
 }
