@@ -1,15 +1,27 @@
 {
-  "rentals:10:1799520": {
-    "arrived": "2026-12-08T03:01:17.589754+00:00",
-    "movie_id": 1799520,
-    "overview": "A grieving widow travels to Lisbon to meet the recipient of her late husband's heart, only to fall for the woman's brother.",
-    "poster_path": null,
+  "rentals:10:1770811": {
+    "arrived": "2026-12-12T06:35:54.605234+00:00",
+    "movie_id": 1770811,
+    "overview": "A lonely young girl forms an unexpected bond with a woman who agrees to pretend to be her mother for one hour. What begins as a simple lie evolves into a powerful emotional journey about love, identity, and sacrifice.",
+    "poster_path": "/a1731cfkN7OHxDCKd9bQlV3miWO.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-12",
+    "publish_after": "2026-12-18",
     "reason": "reviews",
-    "release_date": "2026-12-05",
-    "title": "Christmas from the Heart"
+    "release_date": "2026-12-11",
+    "title": "A Mother For An Hour"
+  },
+  "rentals:10:1786213": {
+    "arrived": "2026-12-12T06:35:54.605234+00:00",
+    "movie_id": 1786213,
+    "overview": "When a celebrity baker is found unconscious during Winter Haven's 100th Annual Christmas Cookie Challenge, amateur sleuth Vera Vexley races to clear her friend's name. With stolen recipes, hidden secrets and a cryptic crossword clue leading the way, Vera must solve the mystery before Christmas.",
+    "poster_path": "/kIFtTfggNx3hl3DN6mmp2ZjtSsx.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-17",
+    "reason": "reviews",
+    "release_date": "2026-12-10",
+    "title": "A Christmas Cookie Caper: A Puzzle Time Mystery"
   },
   "rentals:10:1799521": {
     "arrived": "2026-12-09T00:09:27.378646+00:00",
@@ -59,17 +71,17 @@
     "release_date": "2026-12-07",
     "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short"
   },
-  "svod:1899:1864114": {
-    "arrived": "2026-12-10T04:16:17.701499+00:00",
-    "movie_id": 1864114,
-    "overview": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House\u2014the beloved community theater where she grew up dancing\u2014is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
-    "poster_path": "/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg",
-    "provider_id": 1899,
-    "provider_name": "Max",
-    "publish_after": "2026-12-12",
+  "svod:8:1625106": {
+    "arrived": "2026-12-12T06:35:54.605234+00:00",
+    "movie_id": 1625106,
+    "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+    "poster_path": "/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-17",
     "reason": "reviews",
-    "release_date": "2026-12-05",
-    "title": "Tapping into Christmas"
+    "release_date": "2026-12-10",
+    "title": "Permafrost"
   },
   "svod:8:1866031": {
     "arrived": "2026-12-11T06:39:14.330516+00:00",
