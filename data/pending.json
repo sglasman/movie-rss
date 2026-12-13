@@ -23,18 +23,6 @@
     "release_date": "2026-12-10",
     "title": "A Christmas Cookie Caper: A Puzzle Time Mystery"
   },
-  "rentals:10:1799521": {
-    "arrived": "2026-12-09T00:09:27.378646+00:00",
-    "movie_id": 1799521,
-    "overview": "An events coordinator reunites a veteran with his estranged son, who unexpectedly falls for the woman responsible for bringing them back together.",
-    "poster_path": "/xo1v8JvHyhFUSVY45Q1yMWEWj3e.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-13",
-    "reason": "reviews",
-    "release_date": "2026-12-06",
-    "title": "Mending Hearts for Christmas"
-  },
   "rentals:10:1810582": {
     "arrived": "2026-12-10T04:16:17.701499+00:00",
     "movie_id": 1810582,
@@ -59,6 +47,30 @@
     "release_date": "2026-12-11",
     "title": "Born in Gaza II"
   },
+  "rentals:10:1871500": {
+    "arrived": "2026-12-13T05:15:31.180388+00:00",
+    "movie_id": 1871500,
+    "overview": "High schooler Bernard \u201cBernie\u201d Pearson finds himself in a school investigation to figure out who pulled the fire alarm, sending him and 4 other students into a labyrinth of investigations that might send everything ablaze",
+    "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Ignition"
+  },
+  "svod:15:1584720": {
+    "arrived": "2026-12-13T05:15:31.180388+00:00",
+    "movie_id": 1584720,
+    "overview": "Nurullah\u2019s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi\u2019s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+    "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "provider_id": 15,
+    "provider_name": "Hulu",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Recep Ivedik 8 - Part 1: On Tab"
+  },
   "svod:15:1794619": {
     "arrived": "2026-12-09T00:09:27.378646+00:00",
     "movie_id": 1794619,
@@ -70,6 +82,30 @@
     "reason": "reviews",
     "release_date": "2026-12-07",
     "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short"
+  },
+  "svod:8:1515392": {
+    "arrived": "2026-12-13T05:15:31.180388+00:00",
+    "movie_id": 1515392,
+    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Bad Day"
+  },
+  "svod:8:1623160": {
+    "arrived": "2026-12-13T05:15:31.180388+00:00",
+    "movie_id": 1623160,
+    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Proxies"
   },
   "svod:8:1625106": {
     "arrived": "2026-12-12T06:35:54.605234+00:00",
@@ -94,5 +130,17 @@
     "reason": "reviews",
     "release_date": "2026-12-09",
     "title": "Sing: Holiday Dance-Off"
+  },
+  "svod:9:1871500": {
+    "arrived": "2026-12-13T05:15:31.180388+00:00",
+    "movie_id": 1871500,
+    "overview": "High schooler Bernard \u201cBernie\u201d Pearson finds himself in a school investigation to figure out who pulled the fire alarm, sending him and 4 other students into a labyrinth of investigations that might send everything ablaze",
+    "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
+    "provider_id": 9,
+    "provider_name": "Prime Video",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Ignition"
   }
 }
