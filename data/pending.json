@@ -23,17 +23,29 @@
     "release_date": "2026-12-10",
     "title": "A Christmas Cookie Caper: A Puzzle Time Mystery"
   },
-  "rentals:10:1810582": {
-    "arrived": "2026-12-10T04:16:17.701499+00:00",
-    "movie_id": 1810582,
-    "overview": "Recalling a seven-decade career as a prolific TV producer and director, George Schlatter created Rowan & Martin\u2019s Laugh-In, the groundbreaking comedy variety hour that launched on NBC in 1968.",
-    "poster_path": "/2E8MAcwjM9rRdIYyu0obupGnahV.jpg",
+  "rentals:10:1799524": {
+    "arrived": "2026-12-15T10:52:20.762159+00:00",
+    "movie_id": 1799524,
+    "overview": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
+    "poster_path": "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-15",
+    "publish_after": "2026-12-19",
     "reason": "reviews",
-    "release_date": "2026-12-08",
-    "title": "Sock It to Me: The Legend of George Schlatter"
+    "release_date": "2026-12-12",
+    "title": "Mistletoe in Mexico"
+  },
+  "rentals:10:1799525": {
+    "arrived": "2026-12-15T10:52:20.762159+00:00",
+    "movie_id": 1799525,
+    "overview": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
+    "poster_path": "/tlBijitmfdnzc1NAJaPsqIEOyDh.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-19",
+    "reason": "reviews",
+    "release_date": "2026-12-12",
+    "title": "A Very Merry Detour"
   },
   "rentals:10:1837227": {
     "arrived": "2026-12-11T06:39:14.330516+00:00",
