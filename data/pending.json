@@ -71,6 +71,18 @@
     "release_date": "2026-12-11",
     "title": "Ignition"
   },
+  "rentals:10:926382": {
+    "arrived": "2026-12-16T21:49:28.434103+00:00",
+    "movie_id": 926382,
+    "overview": "Cheerleaders attending a cheer camp are stalked by a masked murder.",
+    "poster_path": "/uNRTwFqQTjvk159vqMlGBBuaiyt.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-22",
+    "reason": "reviews",
+    "release_date": "2026-12-15",
+    "title": "Cheer Bloody Murder"
+  },
   "svod:15:1584720": {
     "arrived": "2026-12-13T05:15:31.180388+00:00",
     "movie_id": 1584720,
@@ -94,6 +106,18 @@
     "reason": "reviews",
     "release_date": "2026-12-11",
     "title": "Bad Day"
+  },
+  "svod:8:1620662": {
+    "arrived": "2026-12-16T21:49:28.434103+00:00",
+    "movie_id": 1620662,
+    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+    "poster_path": "/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-22",
+    "reason": "reviews",
+    "release_date": "2026-12-15",
+    "title": "The Champs"
   },
   "svod:8:1623160": {
     "arrived": "2026-12-13T05:15:31.180388+00:00",
