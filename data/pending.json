@@ -119,17 +119,17 @@
     "release_date": "2026-12-10",
     "title": "Permafrost"
   },
-  "svod:8:1866031": {
-    "arrived": "2026-12-11T06:39:14.330516+00:00",
-    "movie_id": 1866031,
-    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
-    "poster_path": "/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-16",
+  "svod:9:1761050": {
+    "arrived": "2026-12-16T06:38:21.395456+00:00",
+    "movie_id": 1761050,
+    "overview": "On May 31, 2026, Japan's beloved idol group ARASHI's activities came to an end. This documentary follows the five members through the group's final moments across their five-dome tour, \"ARASHI LIVE TOUR 2026 'We are ARASHI.'\" After roughly 27 years as idols, each of the five members divulges their innermost and as-yet unspoken thoughts as the group winds down to their chosen finale.",
+    "poster_path": "/pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",
+    "provider_id": 9,
+    "provider_name": "Prime Video",
+    "publish_after": "2026-12-22",
     "reason": "reviews",
-    "release_date": "2026-12-09",
-    "title": "Sing: Holiday Dance-Off"
+    "release_date": "2026-12-15",
+    "title": "5 -Our Time as ARASHI-"
   },
   "svod:9:1871500": {
     "arrived": "2026-12-13T05:15:31.180388+00:00",
