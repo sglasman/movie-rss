@@ -11,18 +11,6 @@
     "release_date": "2026-12-11",
     "title": "A Mother For An Hour"
   },
-  "rentals:10:1786213": {
-    "arrived": "2026-12-12T06:35:54.605234+00:00",
-    "movie_id": 1786213,
-    "overview": "When a celebrity baker is found unconscious during Winter Haven's 100th Annual Christmas Cookie Challenge, amateur sleuth Vera Vexley races to clear her friend's name. With stolen recipes, hidden secrets and a cryptic crossword clue leading the way, Vera must solve the mystery before Christmas.",
-    "poster_path": "/kIFtTfggNx3hl3DN6mmp2ZjtSsx.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-17",
-    "reason": "reviews",
-    "release_date": "2026-12-10",
-    "title": "A Christmas Cookie Caper: A Puzzle Time Mystery"
-  },
   "rentals:10:1799524": {
     "arrived": "2026-12-15T10:52:20.762159+00:00",
     "movie_id": 1799524,
@@ -107,6 +95,18 @@
     "release_date": "2026-12-11",
     "title": "Bad Day"
   },
+  "svod:8:1559982": {
+    "arrived": "2026-12-17T18:29:38.381967+00:00",
+    "movie_id": 1559982,
+    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+    "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-23",
+    "reason": "reviews",
+    "release_date": "2026-12-16",
+    "title": "Give Me Some Sugah"
+  },
   "svod:8:1620662": {
     "arrived": "2026-12-16T21:49:28.434103+00:00",
     "movie_id": 1620662,
@@ -131,17 +131,41 @@
     "release_date": "2026-12-11",
     "title": "Proxies"
   },
-  "svod:8:1625106": {
-    "arrived": "2026-12-12T06:35:54.605234+00:00",
-    "movie_id": 1625106,
-    "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-    "poster_path": "/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+  "svod:8:1760714": {
+    "arrived": "2026-12-17T18:29:38.381967+00:00",
+    "movie_id": 1760714,
+    "overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+    "poster_path": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
     "provider_id": 8,
     "provider_name": "Netflix",
-    "publish_after": "2026-12-17",
+    "publish_after": "2026-12-23",
     "reason": "reviews",
-    "release_date": "2026-12-10",
-    "title": "Permafrost"
+    "release_date": "2026-12-16",
+    "title": "The Faithful Gathering"
+  },
+  "svod:8:1780021": {
+    "arrived": "2026-12-17T18:29:38.381967+00:00",
+    "movie_id": 1780021,
+    "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+    "poster_path": "/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-18",
+    "reason": "reviews",
+    "release_date": "2026-12-11",
+    "title": "Another Disaster Holiday"
+  },
+  "svod:8:1831555": {
+    "arrived": "2026-12-17T18:29:38.381967+00:00",
+    "movie_id": 1831555,
+    "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-23",
+    "reason": "reviews",
+    "release_date": "2026-12-16",
+    "title": "A Deadly Affair: The Pamela Smart Story"
   },
   "svod:9:1761050": {
     "arrived": "2026-12-16T06:38:21.395456+00:00",
