@@ -1,15 +1,15 @@
 {
-  "rentals:10:1770811": {
-    "arrived": "2026-12-12T06:35:54.605234+00:00",
-    "movie_id": 1770811,
-    "overview": "A lonely young girl forms an unexpected bond with a woman who agrees to pretend to be her mother for one hour. What begins as a simple lie evolves into a powerful emotional journey about love, identity, and sacrifice.",
-    "poster_path": "/a1731cfkN7OHxDCKd9bQlV3miWO.jpg",
+  "rentals:10:1393964": {
+    "arrived": "2026-12-18T18:10:55.124506+00:00",
+    "movie_id": 1393964,
+    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+    "poster_path": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-18",
+    "publish_after": "2026-12-25",
     "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "A Mother For An Hour"
+    "release_date": "2026-12-18",
+    "title": "After the Silence"
   },
   "rentals:10:1799524": {
     "arrived": "2026-12-15T10:52:20.762159+00:00",
@@ -35,29 +35,17 @@
     "release_date": "2026-12-12",
     "title": "A Very Merry Detour"
   },
-  "rentals:10:1837227": {
-    "arrived": "2026-12-11T06:39:14.330516+00:00",
-    "movie_id": 1837227,
-    "overview": "The sequel to Hernan Zin\u2019s Oscar-shortlisted documentary Born in Gaza.  In 2014, Born in Gaza documented the lives of ten Palestinian children growing up under siege. The documentary offered an intimate portrait of childhood in Gaza during the 2014 war.  Ten years later, Born in Gaza II returns to some of the children we first met, revisiting their stories and exploring how their lives have unfolded as Gaza faces another devastating war.",
-    "poster_path": null,
+  "rentals:10:1882841": {
+    "arrived": "2026-12-18T18:10:55.124506+00:00",
+    "movie_id": 1882841,
+    "overview": "On Mars, children learn everything from machines. Then Bomar and Girmar catch a broadcast from the North Pole and discover what they\u2019ve been missing. Their father, Kimar, sets out to bring Christmas to Mars by kidnapping Santa Claus. Earth kids Billy and Betty Foster get swept up in the mission, too. With a Martian toy factory to run, a saboteur to outwit and a sleigh waiting back home, Santa has to find someone who can keep Christmas going on Mars before time runs out on Earth.",
+    "poster_path": "/xedxA5EewUNImxPXOKQNb9stOiZ.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-18",
+    "publish_after": "2026-12-22",
     "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Born in Gaza II"
-  },
-  "rentals:10:1871500": {
-    "arrived": "2026-12-13T05:15:31.180388+00:00",
-    "movie_id": 1871500,
-    "overview": "High schooler Bernard \u201cBernie\u201d Pearson finds himself in a school investigation to figure out who pulled the fire alarm, sending him and 4 other students into a labyrinth of investigations that might send everything ablaze",
-    "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-18",
-    "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Ignition"
+    "release_date": "2026-12-15",
+    "title": "Santa Claus Conquers the Martians"
   },
   "rentals:10:926382": {
     "arrived": "2026-12-16T21:49:28.434103+00:00",
@@ -71,29 +59,17 @@
     "release_date": "2026-12-15",
     "title": "Cheer Bloody Murder"
   },
-  "svod:15:1584720": {
-    "arrived": "2026-12-13T05:15:31.180388+00:00",
-    "movie_id": 1584720,
-    "overview": "Nurullah\u2019s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi\u2019s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-    "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-    "provider_id": 15,
-    "provider_name": "Hulu",
-    "publish_after": "2026-12-18",
-    "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Recep Ivedik 8 - Part 1: On Tab"
-  },
-  "svod:8:1515392": {
-    "arrived": "2026-12-13T05:15:31.180388+00:00",
-    "movie_id": 1515392,
-    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-    "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+  "svod:8:1417487": {
+    "arrived": "2026-12-18T18:10:55.124506+00:00",
+    "movie_id": 1417487,
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
     "provider_id": 8,
     "provider_name": "Netflix",
-    "publish_after": "2026-12-18",
+    "publish_after": "2026-12-23",
     "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Bad Day"
+    "release_date": "2026-12-16",
+    "title": "Chor Nikal Ke Bhaga 2"
   },
   "svod:8:1559982": {
     "arrived": "2026-12-17T18:29:38.381967+00:00",
@@ -119,18 +95,6 @@
     "release_date": "2026-12-15",
     "title": "The Champs"
   },
-  "svod:8:1623160": {
-    "arrived": "2026-12-13T05:15:31.180388+00:00",
-    "movie_id": 1623160,
-    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-    "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-18",
-    "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Proxies"
-  },
   "svod:8:1760714": {
     "arrived": "2026-12-17T18:29:38.381967+00:00",
     "movie_id": 1760714,
@@ -142,18 +106,6 @@
     "reason": "reviews",
     "release_date": "2026-12-16",
     "title": "The Faithful Gathering"
-  },
-  "svod:8:1780021": {
-    "arrived": "2026-12-17T18:29:38.381967+00:00",
-    "movie_id": 1780021,
-    "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-    "poster_path": "/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-18",
-    "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Another Disaster Holiday"
   },
   "svod:8:1831555": {
     "arrived": "2026-12-17T18:29:38.381967+00:00",
@@ -167,6 +119,18 @@
     "release_date": "2026-12-16",
     "title": "A Deadly Affair: The Pamela Smart Story"
   },
+  "svod:9:1092934": {
+    "arrived": "2026-12-18T18:10:55.124506+00:00",
+    "movie_id": 1092934,
+    "overview": "Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.",
+    "poster_path": "/1EnNejEmLL0JRCS5T0TC3xvis2P.jpg",
+    "provider_id": 9,
+    "provider_name": "Prime Video",
+    "publish_after": "2026-12-25",
+    "reason": "reviews",
+    "release_date": "2026-12-18",
+    "title": "Ministry of Love"
+  },
   "svod:9:1761050": {
     "arrived": "2026-12-16T06:38:21.395456+00:00",
     "movie_id": 1761050,
@@ -179,16 +143,16 @@
     "release_date": "2026-12-15",
     "title": "5 -Our Time as ARASHI-"
   },
-  "svod:9:1871500": {
-    "arrived": "2026-12-13T05:15:31.180388+00:00",
-    "movie_id": 1871500,
-    "overview": "High schooler Bernard \u201cBernie\u201d Pearson finds himself in a school investigation to figure out who pulled the fire alarm, sending him and 4 other students into a labyrinth of investigations that might send everything ablaze",
-    "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
+  "svod:9:1882841": {
+    "arrived": "2026-12-18T18:10:55.124506+00:00",
+    "movie_id": 1882841,
+    "overview": "On Mars, children learn everything from machines. Then Bomar and Girmar catch a broadcast from the North Pole and discover what they\u2019ve been missing. Their father, Kimar, sets out to bring Christmas to Mars by kidnapping Santa Claus. Earth kids Billy and Betty Foster get swept up in the mission, too. With a Martian toy factory to run, a saboteur to outwit and a sleigh waiting back home, Santa has to find someone who can keep Christmas going on Mars before time runs out on Earth.",
+    "poster_path": "/xedxA5EewUNImxPXOKQNb9stOiZ.jpg",
     "provider_id": 9,
     "provider_name": "Prime Video",
-    "publish_after": "2026-12-18",
+    "publish_after": "2026-12-22",
     "reason": "reviews",
-    "release_date": "2026-12-11",
-    "title": "Ignition"
+    "release_date": "2026-12-15",
+    "title": "Santa Claus Conquers the Martians"
   }
 }
