@@ -11,29 +11,17 @@
     "release_date": "2026-12-18",
     "title": "After the Silence"
   },
-  "rentals:10:1799524": {
-    "arrived": "2026-12-15T10:52:20.762159+00:00",
-    "movie_id": 1799524,
-    "overview": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
-    "poster_path": "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
+  "rentals:10:1881335": {
+    "arrived": "2026-12-19T17:41:04.052817+00:00",
+    "movie_id": 1881335,
+    "overview": "In late 2026, the United States lost its measles elimination status. FRONTLINE, in collaboration with the Pittsburgh Post-Gazette, investigates the road to this moment, focusing on falling vaccination rates in Pennsylvania, an epicenter of the deadly measles resurgence.",
+    "poster_path": "/4IJoDRh123WKqLZeXs5EopKYoAl.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2026-12-19",
+    "publish_after": "2026-12-22",
     "reason": "reviews",
-    "release_date": "2026-12-12",
-    "title": "Mistletoe in Mexico"
-  },
-  "rentals:10:1799525": {
-    "arrived": "2026-12-15T10:52:20.762159+00:00",
-    "movie_id": 1799525,
-    "overview": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
-    "poster_path": "/tlBijitmfdnzc1NAJaPsqIEOyDh.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-19",
-    "reason": "reviews",
-    "release_date": "2026-12-12",
-    "title": "A Very Merry Detour"
+    "release_date": "2026-12-15",
+    "title": "Outbreak In Pennsylvania"
   },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
@@ -83,6 +71,18 @@
     "release_date": "2026-12-16",
     "title": "Give Me Some Sugah"
   },
+  "svod:8:1619544": {
+    "arrived": "2026-12-19T17:41:04.052817+00:00",
+    "movie_id": 1619544,
+    "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+    "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-25",
+    "reason": "reviews",
+    "release_date": "2026-12-18",
+    "title": "Crappy Birthday to You"
+  },
   "svod:8:1620662": {
     "arrived": "2026-12-16T21:49:28.434103+00:00",
     "movie_id": 1620662,
@@ -118,6 +118,18 @@
     "reason": "reviews",
     "release_date": "2026-12-16",
     "title": "A Deadly Affair: The Pamela Smart Story"
+  },
+  "svod:8:1852796": {
+    "arrived": "2026-12-19T17:41:04.052817+00:00",
+    "movie_id": 1852796,
+    "overview": "A love story, a \u20b9200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive.",
+    "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-25",
+    "reason": "reviews",
+    "release_date": "2026-12-18",
+    "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story"
   },
   "svod:9:1092934": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
