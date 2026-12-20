@@ -47,6 +47,18 @@
     "release_date": "2026-12-15",
     "title": "Cheer Bloody Murder"
   },
+  "svod:1899:1859842": {
+    "arrived": "2026-12-20T17:50:02.942626+00:00",
+    "movie_id": 1859842,
+    "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+    "poster_path": "/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+    "provider_id": 1899,
+    "provider_name": "Max",
+    "publish_after": "2026-12-25",
+    "reason": "reviews",
+    "release_date": "2026-12-18",
+    "title": "Gary Gulman: Grandiloquent"
+  },
   "svod:8:1417487": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
     "movie_id": 1417487,
