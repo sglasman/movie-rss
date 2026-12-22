@@ -11,18 +11,6 @@
     "release_date": "2026-12-18",
     "title": "After the Silence"
   },
-  "rentals:10:1881335": {
-    "arrived": "2026-12-19T17:41:04.052817+00:00",
-    "movie_id": 1881335,
-    "overview": "In late 2026, the United States lost its measles elimination status. FRONTLINE, in collaboration with the Pittsburgh Post-Gazette, investigates the road to this moment, focusing on falling vaccination rates in Pennsylvania, an epicenter of the deadly measles resurgence.",
-    "poster_path": "/4IJoDRh123WKqLZeXs5EopKYoAl.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-22",
-    "reason": "reviews",
-    "release_date": "2026-12-15",
-    "title": "Outbreak In Pennsylvania"
-  },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
     "movie_id": 1882841,
@@ -34,18 +22,6 @@
     "reason": "reviews",
     "release_date": "2026-12-15",
     "title": "Santa Claus Conquers the Martians"
-  },
-  "rentals:10:926382": {
-    "arrived": "2026-12-16T21:49:28.434103+00:00",
-    "movie_id": 926382,
-    "overview": "Cheerleaders attending a cheer camp are stalked by a masked murder.",
-    "poster_path": "/uNRTwFqQTjvk159vqMlGBBuaiyt.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-22",
-    "reason": "reviews",
-    "release_date": "2026-12-15",
-    "title": "Cheer Bloody Murder"
   },
   "svod:1899:1859842": {
     "arrived": "2026-12-20T17:50:02.942626+00:00",
@@ -95,18 +71,6 @@
     "release_date": "2026-12-18",
     "title": "Crappy Birthday to You"
   },
-  "svod:8:1620662": {
-    "arrived": "2026-12-16T21:49:28.434103+00:00",
-    "movie_id": 1620662,
-    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
-    "poster_path": "/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-22",
-    "reason": "reviews",
-    "release_date": "2026-12-15",
-    "title": "The Champs"
-  },
   "svod:8:1760714": {
     "arrived": "2026-12-17T18:29:38.381967+00:00",
     "movie_id": 1760714,
@@ -118,6 +82,18 @@
     "reason": "reviews",
     "release_date": "2026-12-16",
     "title": "The Faithful Gathering"
+  },
+  "svod:8:1827575": {
+    "arrived": "2026-12-22T19:56:33.594528+00:00",
+    "movie_id": 1827575,
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-28",
+    "reason": "reviews",
+    "release_date": "2026-12-21",
+    "title": "Untold: One Giant Upset"
   },
   "svod:8:1831555": {
     "arrived": "2026-12-17T18:29:38.381967+00:00",
@@ -154,18 +130,6 @@
     "reason": "reviews",
     "release_date": "2026-12-18",
     "title": "Ministry of Love"
-  },
-  "svod:9:1761050": {
-    "arrived": "2026-12-16T06:38:21.395456+00:00",
-    "movie_id": 1761050,
-    "overview": "On May 31, 2026, Japan's beloved idol group ARASHI's activities came to an end. This documentary follows the five members through the group's final moments across their five-dome tour, \"ARASHI LIVE TOUR 2026 'We are ARASHI.'\" After roughly 27 years as idols, each of the five members divulges their innermost and as-yet unspoken thoughts as the group winds down to their chosen finale.",
-    "poster_path": "/pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-12-22",
-    "reason": "reviews",
-    "release_date": "2026-12-15",
-    "title": "5 -Our Time as ARASHI-"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
