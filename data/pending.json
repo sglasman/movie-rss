@@ -35,30 +35,6 @@
     "release_date": "2026-12-18",
     "title": "Gary Gulman: Grandiloquent"
   },
-  "svod:8:1417487": {
-    "arrived": "2026-12-18T18:10:55.124506+00:00",
-    "movie_id": 1417487,
-    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-23",
-    "reason": "reviews",
-    "release_date": "2026-12-16",
-    "title": "Chor Nikal Ke Bhaga 2"
-  },
-  "svod:8:1559982": {
-    "arrived": "2026-12-17T18:29:38.381967+00:00",
-    "movie_id": 1559982,
-    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-    "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-23",
-    "reason": "reviews",
-    "release_date": "2026-12-16",
-    "title": "Give Me Some Sugah"
-  },
   "svod:8:1619544": {
     "arrived": "2026-12-19T17:41:04.052817+00:00",
     "movie_id": 1619544,
@@ -71,18 +47,6 @@
     "release_date": "2026-12-18",
     "title": "Crappy Birthday to You"
   },
-  "svod:8:1760714": {
-    "arrived": "2026-12-17T18:29:38.381967+00:00",
-    "movie_id": 1760714,
-    "overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
-    "poster_path": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-23",
-    "reason": "reviews",
-    "release_date": "2026-12-16",
-    "title": "The Faithful Gathering"
-  },
   "svod:8:1827575": {
     "arrived": "2026-12-22T19:56:33.594528+00:00",
     "movie_id": 1827575,
@@ -94,18 +58,6 @@
     "reason": "reviews",
     "release_date": "2026-12-21",
     "title": "Untold: One Giant Upset"
-  },
-  "svod:8:1831555": {
-    "arrived": "2026-12-17T18:29:38.381967+00:00",
-    "movie_id": 1831555,
-    "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
-    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-23",
-    "reason": "reviews",
-    "release_date": "2026-12-16",
-    "title": "A Deadly Affair: The Pamela Smart Story"
   },
   "svod:8:1852796": {
     "arrived": "2026-12-19T17:41:04.052817+00:00",
