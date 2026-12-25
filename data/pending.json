@@ -1,16 +1,4 @@
 {
-  "rentals:10:1393964": {
-    "arrived": "2026-12-18T18:10:55.124506+00:00",
-    "movie_id": 1393964,
-    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
-    "poster_path": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-25",
-    "reason": "reviews",
-    "release_date": "2026-12-18",
-    "title": "After the Silence"
-  },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
     "movie_id": 1882841,
@@ -23,29 +11,29 @@
     "release_date": "2026-12-15",
     "title": "Santa Claus Conquers the Martians"
   },
-  "svod:1899:1859842": {
-    "arrived": "2026-12-20T17:50:02.942626+00:00",
-    "movie_id": 1859842,
-    "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
-    "poster_path": "/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
-    "provider_id": 1899,
-    "provider_name": "Max",
-    "publish_after": "2026-12-25",
+  "rentals:10:1883526": {
+    "arrived": "2026-12-25T19:21:25.914709+00:00",
+    "movie_id": 1883526,
+    "overview": "As four jurors deliberate the fate of a man accused of murder, a lone dissenting voice challenges the others, igniting a confrontation between moral conviction and reasonable doubt.",
+    "poster_path": "/5WdBz0PiGagc24rd4e1FgFBnVYz.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2027-01-01",
     "reason": "reviews",
-    "release_date": "2026-12-18",
-    "title": "Gary Gulman: Grandiloquent"
+    "release_date": "2026-12-25",
+    "title": "The Verdict"
   },
-  "svod:8:1619544": {
-    "arrived": "2026-12-19T17:41:04.052817+00:00",
-    "movie_id": 1619544,
-    "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
-    "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+  "svod:8:1395907": {
+    "arrived": "2026-12-25T19:21:25.914709+00:00",
+    "movie_id": 1395907,
+    "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+    "poster_path": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
     "provider_id": 8,
     "provider_name": "Netflix",
-    "publish_after": "2026-12-25",
+    "publish_after": "2026-12-31",
     "reason": "reviews",
-    "release_date": "2026-12-18",
-    "title": "Crappy Birthday to You"
+    "release_date": "2026-12-24",
+    "title": "Adhure Hum Adhure Tum"
   },
   "svod:8:1620334": {
     "arrived": "2026-12-24T19:33:47.574412+00:00",
@@ -70,30 +58,6 @@
     "reason": "reviews",
     "release_date": "2026-12-21",
     "title": "Untold: One Giant Upset"
-  },
-  "svod:8:1852796": {
-    "arrived": "2026-12-19T17:41:04.052817+00:00",
-    "movie_id": 1852796,
-    "overview": "A love story, a \u20b9200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive.",
-    "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-25",
-    "reason": "reviews",
-    "release_date": "2026-12-18",
-    "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story"
-  },
-  "svod:9:1092934": {
-    "arrived": "2026-12-18T18:10:55.124506+00:00",
-    "movie_id": 1092934,
-    "overview": "Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.",
-    "poster_path": "/1EnNejEmLL0JRCS5T0TC3xvis2P.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-12-25",
-    "reason": "reviews",
-    "release_date": "2026-12-18",
-    "title": "Ministry of Love"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
