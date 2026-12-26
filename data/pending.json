@@ -35,6 +35,18 @@
     "release_date": "2026-12-24",
     "title": "Adhure Hum Adhure Tum"
   },
+  "svod:8:1579433": {
+    "arrived": "2026-12-26T18:10:29.322538+00:00",
+    "movie_id": 1579433,
+    "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+    "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2027-01-01",
+    "reason": "reviews",
+    "release_date": "2026-12-25",
+    "title": "Mission: Cross 2"
+  },
   "svod:8:1620334": {
     "arrived": "2026-12-24T19:33:47.574412+00:00",
     "movie_id": 1620334,
@@ -58,6 +70,18 @@
     "reason": "reviews",
     "release_date": "2026-12-21",
     "title": "Untold: One Giant Upset"
+  },
+  "svod:8:1837248": {
+    "arrived": "2026-12-26T18:10:29.322538+00:00",
+    "movie_id": 1837248,
+    "overview": "Gabriel Iglesias takes on Texas in his milestone 10th special, turning family chaos, Lone Star State rivalries and celebrity run-ins into comedy gold.",
+    "poster_path": "/ao3ZbLVoLQ5phPeQpgJNrVYBMQv.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2026-12-31",
+    "reason": "reviews",
+    "release_date": "2026-12-24",
+    "title": "Gabriel Iglesias: Lone Star Fluffy"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
