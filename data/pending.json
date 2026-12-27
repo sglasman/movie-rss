@@ -1,4 +1,28 @@
 {
+  "rentals:10:1453346": {
+    "arrived": "2026-12-27T18:30:04.816086+00:00",
+    "movie_id": 1453346,
+    "overview": "Unsatisfied with life after years of writing novels far more interesting than his own life, Larry decides to go on one last adventure in the Isle of Skye before his scheduled demise.",
+    "poster_path": "/u4bCbNNREEePaQlL96K4NL7hZUq.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2027-01-01",
+    "reason": "reviews",
+    "release_date": "2026-12-25",
+    "title": "Happy as Larry"
+  },
+  "rentals:10:1644513": {
+    "arrived": "2026-12-27T18:30:04.816086+00:00",
+    "movie_id": 1644513,
+    "overview": "When a series of money-making schemes backfire, a luckless store manager and his waitress wife become unlikely outlaws. The couple runs for their lives from the police, a vigilante, and a psychopath.",
+    "poster_path": "/q02chhQVT2wi23tqILkyrQWY7Nd.jpg",
+    "provider_id": 10,
+    "provider_name": "Amazon Video",
+    "publish_after": "2026-12-31",
+    "reason": "reviews",
+    "release_date": "2026-12-24",
+    "title": "The Desperate"
+  },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
     "movie_id": 1882841,
