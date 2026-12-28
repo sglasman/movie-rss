@@ -83,18 +83,6 @@
     "release_date": "2026-12-23",
     "title": "Revenge"
   },
-  "svod:8:1827575": {
-    "arrived": "2026-12-22T19:56:33.594528+00:00",
-    "movie_id": 1827575,
-    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
-    "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-28",
-    "reason": "reviews",
-    "release_date": "2026-12-21",
-    "title": "Untold: One Giant Upset"
-  },
   "svod:8:1837248": {
     "arrived": "2026-12-26T18:10:29.322538+00:00",
     "movie_id": 1837248,
@@ -106,6 +94,30 @@
     "reason": "reviews",
     "release_date": "2026-12-24",
     "title": "Gabriel Iglesias: Lone Star Fluffy"
+  },
+  "svod:8:1843733": {
+    "arrived": "2026-12-28T23:24:57.336211+00:00",
+    "movie_id": 1843733,
+    "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King\u2019s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+    "poster_path": "/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2027-01-02",
+    "reason": "reviews",
+    "release_date": "2026-12-26",
+    "title": "The Trust"
+  },
+  "svod:8:1890343": {
+    "arrived": "2026-12-28T23:24:57.336211+00:00",
+    "movie_id": 1890343,
+    "overview": "Bills vs. Broncos",
+    "poster_path": "/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
+    "provider_id": 8,
+    "provider_name": "Netflix",
+    "publish_after": "2027-01-01",
+    "reason": "reviews",
+    "release_date": "2026-12-25",
+    "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
