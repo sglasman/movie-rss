@@ -71,18 +71,6 @@
     "release_date": "2026-12-25",
     "title": "Mission: Cross 2"
   },
-  "svod:8:1620334": {
-    "arrived": "2026-12-24T19:33:47.574412+00:00",
-    "movie_id": 1620334,
-    "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-    "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-30",
-    "reason": "reviews",
-    "release_date": "2026-12-23",
-    "title": "Revenge"
-  },
   "svod:8:1837248": {
     "arrived": "2026-12-26T18:10:29.322538+00:00",
     "movie_id": 1837248,
@@ -118,6 +106,18 @@
     "reason": "reviews",
     "release_date": "2026-12-25",
     "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos"
+  },
+  "svod:9:1879724": {
+    "arrived": "2026-12-30T23:39:45.317429+00:00",
+    "movie_id": 1879724,
+    "overview": "ROSAL\u00cdA brings the heat of her global sold-out LUX tour. Catch her electrifying full concert film from her Miami show.",
+    "poster_path": "/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg",
+    "provider_id": 9,
+    "provider_name": "Prime Video",
+    "publish_after": "2026-12-31",
+    "reason": "reviews",
+    "release_date": "2026-12-24",
+    "title": "ROSAL\u00cdA, The LUX Tour - Live from Miami"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
