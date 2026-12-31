@@ -11,18 +11,6 @@
     "release_date": "2026-12-25",
     "title": "Happy as Larry"
   },
-  "rentals:10:1644513": {
-    "arrived": "2026-12-27T18:30:04.816086+00:00",
-    "movie_id": 1644513,
-    "overview": "When a series of money-making schemes backfire, a luckless store manager and his waitress wife become unlikely outlaws. The couple runs for their lives from the police, a vigilante, and a psychopath.",
-    "poster_path": "/q02chhQVT2wi23tqILkyrQWY7Nd.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2026-12-31",
-    "reason": "reviews",
-    "release_date": "2026-12-24",
-    "title": "The Desperate"
-  },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
     "movie_id": 1882841,
@@ -47,18 +35,6 @@
     "release_date": "2026-12-25",
     "title": "The Verdict"
   },
-  "svod:8:1395907": {
-    "arrived": "2026-12-25T19:21:25.914709+00:00",
-    "movie_id": 1395907,
-    "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-    "poster_path": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-31",
-    "reason": "reviews",
-    "release_date": "2026-12-24",
-    "title": "Adhure Hum Adhure Tum"
-  },
   "svod:8:1579433": {
     "arrived": "2026-12-26T18:10:29.322538+00:00",
     "movie_id": 1579433,
@@ -70,18 +46,6 @@
     "reason": "reviews",
     "release_date": "2026-12-25",
     "title": "Mission: Cross 2"
-  },
-  "svod:8:1837248": {
-    "arrived": "2026-12-26T18:10:29.322538+00:00",
-    "movie_id": 1837248,
-    "overview": "Gabriel Iglesias takes on Texas in his milestone 10th special, turning family chaos, Lone Star State rivalries and celebrity run-ins into comedy gold.",
-    "poster_path": "/ao3ZbLVoLQ5phPeQpgJNrVYBMQv.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2026-12-31",
-    "reason": "reviews",
-    "release_date": "2026-12-24",
-    "title": "Gabriel Iglesias: Lone Star Fluffy"
   },
   "svod:8:1843733": {
     "arrived": "2026-12-28T23:24:57.336211+00:00",
@@ -106,18 +70,6 @@
     "reason": "reviews",
     "release_date": "2026-12-25",
     "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos"
-  },
-  "svod:9:1879724": {
-    "arrived": "2026-12-30T23:39:45.317429+00:00",
-    "movie_id": 1879724,
-    "overview": "ROSAL\u00cdA brings the heat of her global sold-out LUX tour. Catch her electrifying full concert film from her Miami show.",
-    "poster_path": "/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg",
-    "provider_id": 9,
-    "provider_name": "Prime Video",
-    "publish_after": "2026-12-31",
-    "reason": "reviews",
-    "release_date": "2026-12-24",
-    "title": "ROSAL\u00cdA, The LUX Tour - Live from Miami"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
