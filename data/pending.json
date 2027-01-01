@@ -1,15 +1,15 @@
 {
-  "rentals:10:1453346": {
-    "arrived": "2026-12-27T18:30:04.816086+00:00",
-    "movie_id": 1453346,
-    "overview": "Unsatisfied with life after years of writing novels far more interesting than his own life, Larry decides to go on one last adventure in the Isle of Skye before his scheduled demise.",
-    "poster_path": "/u4bCbNNREEePaQlL96K4NL7hZUq.jpg",
+  "rentals:10:1858721": {
+    "arrived": "2027-01-01T20:54:31.984700+00:00",
+    "movie_id": 1858721,
+    "overview": "Jake Langmore, a terminally ill man with nothing left to lose, walks into the Serpent's Den, a forgotten underground pool hall, seeking revenge against Silas, the ruthless crime boss who murdered his father decades earlier. Armed with a homemade bomb and a dead man's switch, Jake traps Silas and his crew inside, forcing them into a deadly game of eight-ball where the stakes are life and death. As each shot is played, buried secrets, betrayals, and desperate motives emerge, exposing a botched multi-million-dollar cryptocurrency heist and turning allies against one another. With the clock ticking, tempers exploding, and survival hanging on every shot, the final game becomes a brutal psychological battle where only one person can leave the Serpent's Den alive.",
+    "poster_path": "/9kE6EsLqiDbBcCfexfumgfnkucC.jpg",
     "provider_id": 10,
     "provider_name": "Amazon Video",
-    "publish_after": "2027-01-01",
+    "publish_after": "2027-01-08",
     "reason": "reviews",
-    "release_date": "2026-12-25",
-    "title": "Happy as Larry"
+    "release_date": "2027-01-01",
+    "title": "Serpent's Den"
   },
   "rentals:10:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
@@ -23,30 +23,6 @@
     "release_date": "2026-12-15",
     "title": "Santa Claus Conquers the Martians"
   },
-  "rentals:10:1883526": {
-    "arrived": "2026-12-25T19:21:25.914709+00:00",
-    "movie_id": 1883526,
-    "overview": "As four jurors deliberate the fate of a man accused of murder, a lone dissenting voice challenges the others, igniting a confrontation between moral conviction and reasonable doubt.",
-    "poster_path": "/5WdBz0PiGagc24rd4e1FgFBnVYz.jpg",
-    "provider_id": 10,
-    "provider_name": "Amazon Video",
-    "publish_after": "2027-01-01",
-    "reason": "reviews",
-    "release_date": "2026-12-25",
-    "title": "The Verdict"
-  },
-  "svod:8:1579433": {
-    "arrived": "2026-12-26T18:10:29.322538+00:00",
-    "movie_id": 1579433,
-    "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-    "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2027-01-01",
-    "reason": "reviews",
-    "release_date": "2026-12-25",
-    "title": "Mission: Cross 2"
-  },
   "svod:8:1843733": {
     "arrived": "2026-12-28T23:24:57.336211+00:00",
     "movie_id": 1843733,
@@ -58,18 +34,6 @@
     "reason": "reviews",
     "release_date": "2026-12-26",
     "title": "The Trust"
-  },
-  "svod:8:1890343": {
-    "arrived": "2026-12-28T23:24:57.336211+00:00",
-    "movie_id": 1890343,
-    "overview": "Bills vs. Broncos",
-    "poster_path": "/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
-    "provider_id": 8,
-    "provider_name": "Netflix",
-    "publish_after": "2027-01-01",
-    "reason": "reviews",
-    "release_date": "2026-12-25",
-    "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos"
   },
   "svod:9:1882841": {
     "arrived": "2026-12-18T18:10:55.124506+00:00",
